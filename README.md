@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Alfayadh Anvaris</h1>
+<h1 align="center">Hi, I'm Alfayadh Anvaris</h1>
 <img src="fullstack.gif" alt="Alfayadh Anvaris" width="900"/>
 <h3 align="justify">I'm a **Junior Programmer** passionate about building modern web and mobile applications. I love exploring clean code architecture and creating digital products that make life easier.</h3>
 
@@ -8,17 +8,15 @@
 
 <p align="left"> <a href="https://twitter.com/strobilusss" target="blank"><img src="https://img.shields.io/twitter/follow/strobilusss?logo=twitter&style=for-the-badge" alt="strobilusss" /></a> </p>
 
-- 🔭 I’m currently working on [AyoPiknik](https://github.com/AlfayadhAnvaris/ayo_piknik)
+-  I’m currently learning **React JS, Express JS**
 
-- 🌱 I’m currently learning **React JS, Express JS**
+-  All of my projects are available at [https://ashfidel.vercel.app/?fbclid=PAZXh0bgNhZW0CMTEAAaZn5An7OXhnK5H8xRGu3NwfH-ZxH7imPdrjzU5OUinyn0iYDZ10Rk-sW5w_aem_PoSVWdnstg9epg9HGMF1qQ](https://ashfidel.vercel.app/?fbclid=PAZXh0bgNhZW0CMTEAAaZn5An7OXhnK5H8xRGu3NwfH-ZxH7imPdrjzU5OUinyn0iYDZ10Rk-sW5w_aem_PoSVWdnstg9epg9HGMF1qQ)
 
-- 👨‍💻 All of my projects are available at [https://ashfidel.vercel.app/?fbclid=PAZXh0bgNhZW0CMTEAAaZn5An7OXhnK5H8xRGu3NwfH-ZxH7imPdrjzU5OUinyn0iYDZ10Rk-sW5w_aem_PoSVWdnstg9epg9HGMF1qQ](https://ashfidel.vercel.app/?fbclid=PAZXh0bgNhZW0CMTEAAaZn5An7OXhnK5H8xRGu3NwfH-ZxH7imPdrjzU5OUinyn0iYDZ10Rk-sW5w_aem_PoSVWdnstg9epg9HGMF1qQ)
+   I regularly write articles on [https://medium.com/@alfayadhanvaris](https://medium.com/@alfayadhanvaris)
 
-- 📝 I regularly write articles on [https://medium.com/@alfayadhanvaris](https://medium.com/@alfayadhanvaris)
+-  Ask me about **PHP, Laravel, MySQL, Flutter, and Dart**
 
-- 💬 Ask me about **PHP, Laravel, MySQL, Flutter, and Dart**
-
-- 📫 How to reach me **alfayadhanvaris@gmail.com**
+-  How to reach me **alfayadhanvaris@gmail.com**
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
