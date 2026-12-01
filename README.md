@@ -1,4 +1,4 @@
-:::writing{variant="document" id="63821"}
+
 # Hi, I'm Alfayadh Anvaris 👋
 
 <p align="center">
@@ -125,4 +125,3 @@
 <p align="center">
   <i>Building, learning, and improving one line of code at a time. 🚀</i>
 </p>
-:::
