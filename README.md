@@ -19,17 +19,17 @@
 
 ---
 
-## 🚀 About Me
+##  About Me
 
-- 🌱 Currently learning **React.js and Express.js**
-- 💻 Explore all my projects at [My Portfolio](https://ashfidel.vercel.app/)
-- ✍️ I regularly write articles on [Medium](https://medium.com/@alfayadhanvaris)
-- 💬 Ask me about **PHP, Laravel, MySQL, Flutter, and Dart**
-- 📫 Reach me at **alfayadhanvaris@gmail.com**
+-  Currently learning **React.js and Express.js**
+-  Explore all my projects at [My Portfolio](https://ashf1del.my.id/)
+-  I regularly write articles on [Medium](https://medium.com/@alfayadhanvaris)
+-  Ask me about **PHP, Laravel, MySQL, Flutter, and Dart**
+-  Reach me at **alfayadhanvaris@gmail.com**
 
 ---
 
-## 🏆 GitHub Trophies
+## GitHub Trophies
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=alfayadhanvaris&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
@@ -37,7 +37,7 @@
 
 ---
 
-## 🌐 Connect With Me
+## Connect With Me
 
 <p align="center">
   <a href="https://dev.to/alfayadhanvaris">
@@ -62,7 +62,7 @@
 
 ---
 
-## 🛠️ Languages and Tools
+##  Languages and Tools
 
 ### Frontend Development
 
@@ -109,7 +109,7 @@
 
 ---
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=alfayadhanvaris&show_icons=true&theme=tokyonight&hide_border=true&locale=en" alt="GitHub Stats" />
