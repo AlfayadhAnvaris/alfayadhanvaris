@@ -1,5 +1,5 @@
 
-# Hi, I'm Alfayadh Anvaris 👋
+# Hi, I'm Alfayadh Anvaris 
 
 <p align="center">
   <img src="fullstack.gif" alt="Full Stack Developer" width="100%" />
